@@ -10,6 +10,7 @@ Important features include:
 * Emergency communication and door safety sensors.
 * Energy-efficient operation.
 * Smooth and reliable performance.
+
 These features help hotel owners select an elevator system that meets their building requirements.
 ## Importance of Installation and Maintenance
 Professional installation and regular maintenance are essential for reliable elevator operation. Scheduled inspections help identify worn components, door problems and other technical issues before they become major concerns.
